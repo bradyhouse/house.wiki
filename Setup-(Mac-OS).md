@@ -79,7 +79,7 @@ directory to interact with the fiddle.sh script.
         	parameters.
 
  
-Again, the `fiddle` alias simply allows you interact with the `~/github/house_master/scripts/fiddle.sh` script from 
+The `fiddle` alias simply allows you interact with the `~/github/house_master/scripts/fiddle.sh` script from 
 anywhere on your system. This means that the supported functions, `create, delete, start ... etc`, effect the contents 
 of the `~/github/house_master/fiddles` directory. 
 
