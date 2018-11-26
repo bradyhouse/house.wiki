@@ -3,9 +3,7 @@ on your machine.  This is how I interact with fiddle.sh on my machine. It allows
 to access fiddle.sh by simply entering `fiddle` from anywhere on your machine. In other
 words, if you are like me and spend a lot of time on the command prompt, this procedure
 frees from having to constantly go back to the scripts directory to interact with
-the fiddle.sh script.  Its my first step towards a `fiddle.sh` CLI. The fiddle.sh script
-provides a setup command to add this alias to your machine. The following procedure
-will walk you through the `details`. 
+the fiddle.sh script.  Its my first step towards a `fiddle.sh` CLI. 
 
  
 1.  Open a terminal window
