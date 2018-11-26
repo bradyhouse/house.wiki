@@ -1,10 +1,11 @@
 The following procedure outlines how to configure a globally accessible `fiddle` alias
-on your machine.  This how I interact with fiddle.sh on my Mac. It allows you
+on your machine.  This is how I interact with fiddle.sh on my machine. It allows me
 to access fiddle.sh by simply entering `fiddle` from anywhere on your machine. In other
 words, if you are like me and spend a lot of time on the command prompt, this procedure
 frees from having to constantly go back to the scripts directory to interact with
-the fiddle.sh script.  Its my first step towards a `fiddle.sh` CLI.  This procedure that 
-you have installed git on your Mac.
+the fiddle.sh script.  Its my first step towards a `fiddle.sh` CLI. The fiddle.sh script
+provides a setup command to add this alias to your machine. The following procedure
+will walk you through the `details`. 
 
  
 1.  Open a terminal window
