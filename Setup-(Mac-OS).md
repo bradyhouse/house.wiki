@@ -1,8 +1,7 @@
 The following procedure outlines how to configure a globally accessible `fiddle` alias
-on your machine, which is generally how I interact with fiddle.sh myself. Having a globally
-defined alias allows you to access fiddle.sh from anywhere on your machine. In other
-words, if you are like me and spend a lot of time on the command prompt, the alias frees
-you from having to constantly go back to the scripts directory to interact with
+on your machine. Having a globally defined alias allows you to access fiddle.sh from 
+anywhere on your machine. In other words, if spend a lot of time on the command prompt, 
+the alias frees you from having to constantly go back to the scripts directory to interact with
 the fiddle.sh script. 
 
  
