@@ -2,7 +2,7 @@ The following procedure outlines how to configure a globally accessible `fiddle`
 on your machine. Having a globally defined alias allows you to access fiddle.sh from 
 anywhere on your machine. If you spend a lot of time working from the command line, 
 having an alias frees you from having to constantly go back to the scripts 
-directory to interact with the fiddle.sh script. 
+directory to interact with the fiddle.sh script.  
 
  
 1.  Open a terminal window
@@ -79,8 +79,8 @@ directory to interact with the fiddle.sh script.
         	parameters.
 
  
-The alias `fiddle` simply allows you interact with the `~/github/house_master/scripts/fiddle.sh`
-script from anywhere on your system. Create / Delete / Start ... etc, effect the contents of
-this directory.
+Again, the `fiddle` alias simply allows you interact with the `~/github/house_master/scripts/fiddle.sh`
+script from anywhere on your system. This means that the supported functions, `create, delete, start ... etc`, 
+effect the contents of the `~/github/house_master/fiddles` directory. 
 
     
