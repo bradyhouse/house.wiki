@@ -1,1 +1,14 @@
-This is a "textile" file.
+h1. Header 1
+
+h2. Header 2
+
+h3. Header 3
+
+bq. This is a block quote
+
+fn1. This is a footnote
+
+# Numbered List item 1
+# Numbered List item 2
+
+"For more info checkout wikipedia":https://en.wikipedia.org/wiki/Textile_%28markup_language%29 
