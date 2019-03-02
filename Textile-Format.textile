@@ -1,10 +1,17 @@
 This is an example of a textile formatted file, which is an alternative to using a standard markdown, ??readme.md??, to document your code.  Note, the format is interesting because it provides a shorthand approach to generating HTML.  In particular, you can write HTML without following XML style formatting. It replaces the concept of tags, with line formatting commands.  Here are some ??rendered?? examples.
 
-h1=. Header 1 Align Center
 
-h2>. Header 2 Align Right
+h1. Header 1
 
-h3<. Header 3 Align Left
+h2. Header 2
+
+h3. Header 3
+
+p<. Align this text left.
+
+p>. Align this text right.
+
+p=. Align this text center.
 
 bq. This is a block quote
 
@@ -14,8 +21,8 @@ fn1. This is a footnote
 # Numbered List item 2
 
 table{border:1px solid black}. 
-{background: #ddd}. |this|is a|row|
-{background: #ccc}.  |this|is a|another row|
+{background: #ddd}. |abc|def|ghij|
+{background: #ccc}.  |klmno|pqrs|tuv|
 
 "For more info checkout wikipedia":https://en.wikipedia.org/wiki/Textile_%28markup_language%29 
 
