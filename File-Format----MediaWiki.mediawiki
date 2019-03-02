@@ -1,1 +1,1 @@
-This is a MediaWiki formatted file.
+This is an example of a MediaWiki formatted file, which is an alternative to using a standard markdown, readme.md file, to document your code.
