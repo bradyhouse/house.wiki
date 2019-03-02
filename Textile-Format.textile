@@ -1,4 +1,4 @@
-This is an example of a textile formatted file, which is an alternative to using a standard markdown, `readme.md`, to document your code.  
+This is an example of a textile formatted file, which is an alternative to using a standard markdown, ??readme.md??, to document your code.  
 
 h1. Header 1
 
