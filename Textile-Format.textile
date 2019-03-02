@@ -1,3 +1,5 @@
+This is an example of a textile formatted file, which is an alternative to using a standard markdown, `readme.md`, to document your code.  
+
 h1. Header 1
 
 h2. Header 2
@@ -12,3 +14,5 @@ fn1. This is a footnote
 # Numbered List item 2
 
 "For more info checkout wikipedia":https://en.wikipedia.org/wiki/Textile_%28markup_language%29 
+
+"To test out the format, try the textism simulator":https://www.booked.net/textism.html#
