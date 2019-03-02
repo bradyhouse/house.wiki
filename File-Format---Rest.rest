@@ -1,4 +1,6 @@
-reStructuredText (RST, ReST, or reST) is a file format for textual data used primarily in the Python programming language community for technical documentation. In other words, JavaDocs for Python.  Below are some rendered examples.  For additional info checkout _wikipedia: https://en.wikipedia.org/wiki/ReStructuredText#Examples_of_reST_markup.
+reStructuredText (RST, ReST, or reST) is a file format for textual data used primarily in the Python programming language community for technical documentation. In other words, JavaDocs for Python.  Below are some rendered examples.  For additional info checkout `wikipedia`__.
+
+__ https://en.wikipedia.org/wiki/ReStructuredText#Examples_of_reST_markup.
 
 
 Section Header
