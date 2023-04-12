@@ -56,6 +56,7 @@ and frameworks:
 |link:https://github.com/bradyhouse/house/tree/master/fiddles/svg[SVG]
 |link:https://github.com/bradyhouse/house/tree/master/fiddles/three[Three.js]
 |link:https://github.com/bradyhouse/house/tree/master/fiddles/tween[Tween.js]
+|link:https://github.com/bradyhouse/house/tree/master/fiddles/vue[Vue.js]
 |=========================================================
 
 To get started with any of the frameworks listed, use the above links to explore the associated collection.  To learn
